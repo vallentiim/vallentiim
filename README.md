@@ -1,6 +1,6 @@
 ### Hi! Nice to meet you, my name is Kléber 😎
 
-- **Currently studying and progressing in Python and CyberSecurity.**
+- **Currently studying and progressing in Python and CyberSecurity (SOC,NOC).**
 - **Studying Computer Science (8º semester)**
 - **Contact email: matheusvalentim528@gmail.com**
 
