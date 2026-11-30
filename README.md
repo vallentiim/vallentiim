@@ -1,4 +1,4 @@
-### Hi! Nice to meet you, my name is Kléber 😎
+### Hi! Nice to meet you.
 
 - **Currently studying and progressing in Python and CyberSecurity (SOC,NOC).**
 - **Studying Computer Science (8º semester)**
