@@ -1,8 +1,8 @@
 ### Hi! Nice to meet you.
 
-- **Currently studying and progressing in Python and CyberSecurity (SOC,NOC).**
-- **Bachelor of Science in Computer Science**
-- **Contact email: matheusvalentim528@gmail.com**
+- **Atualmente estou estudando e me aperfeiçoando em Python e segurança cibernética (SOC, NOC).**
+- **Bacharel em Ciências da Computação**
+- **Contato: matheusvalentim528@gmail.com**
 
 
 
