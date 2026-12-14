@@ -1,4 +1,4 @@
-### Hi! Nice to meet you.
+### Opa, tudo bem?
 
 - **Atualmente estou estudando e me aperfeiçoando em Python e segurança cibernética (SOC, NOC).**
 - **Bacharel em Ciências da Computação**
@@ -6,7 +6,7 @@
 
 
 
-**Development Tools**
+**Ferramentas**
 
   ![Python](https://img.shields.io/badge/python-%23323330?style=for-the-badge&logo=python&logoColor=ffdd54)
   ![Linux](https://img.shields.io/badge/-Linux-%23323330?logo=Linux&logoColor=white&style=for-the-badge)
